@@ -1,5 +1,5 @@
 # pyke
-A Build system made in Python
+A Build system made in Ruby when i was bored
 
 ## Requirements
 spinel, cc or any other C compiler, git and make
