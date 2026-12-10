@@ -1,0 +1,4 @@
+echo "Building..."
+sleep 2
+echo "Done!"
+echo $0
