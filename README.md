@@ -4,8 +4,8 @@ A Build system made in Python
 ## Requirements
 spinel, cc or any other C compiler, git and make
 
-## Installation
-to install pyke, execute these commands:
+## Building from source
+to build pyke, execute these commands:
 ```bash
 git clone https://github.com/bernardo1928/pyke.git
 cd pyke
