@@ -7,7 +7,7 @@ to install pyke, execute these commands:
 git clone https://github.com/bernardo1928/pyke.git
 cd pyke
 make
-``
+```
 after that, the pyke bin will be at bin/
 to install to all users, run this
 ```bash
