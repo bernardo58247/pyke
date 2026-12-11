@@ -11,3 +11,6 @@ clean:
 install: build
 	mkdir -p $(DESTDIR)$(BINDIR)
 	install -m755 bin/pyke $(DESTDIR)$(BINDIR)/pyke
+
+test:
+	ruby -c src/main.rb
