@@ -7,6 +7,7 @@ build:
 
 clean:
 	rm -rf bin/*
+	@echo "cleaned!"
 
 install: build
 	mkdir -p $(DESTDIR)$(BINDIR)
