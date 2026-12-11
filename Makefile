@@ -1,8 +1,8 @@
 PREFIX = /usr/local
 BINDIR = $(PREFIX)/bin
-INSTALL = install
+
 build:
-	rm -rf bin/*
+	mkdir -p "bin/"
 	spinel src/main.rb -o bin/pyke
 
 clean:

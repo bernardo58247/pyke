@@ -17,7 +17,8 @@ if command == "init"
 	  "dir" => "task/",
   	  "shell" => "bash"
 	}))
-	puts "Initialized a structure for Pyke"
+	File.write("task/example", 'echo "Hello, World!"')
+	puts 'Initialized a structure for Pyke and created "task/example"'
 	exit(0)
 end
 	

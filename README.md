@@ -16,3 +16,6 @@ and to install to all users, run this
 sudo make install
 # or use doas
 ```
+
+## How to create a task
+Create your task in "task/" with no extention (for example, a task named Hello-world will be "task/Hello-world") by putting raw commands into it with your preferred editor
