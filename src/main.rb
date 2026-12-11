@@ -1,4 +1,5 @@
 require "json"
+require "fileutils"
 command = ARGV[0]
 
 if command.nil?
@@ -6,6 +7,20 @@ if command.nil?
 	exit(1)
 end
 
+if command == "init"
+	if File.exist?("pykeconfig.json")
+    	puts "Project already initialized"
+    	exit(1)
+	end
+	FileUtils.mkdir_p("task")
+	File.write("pykeconfig.json", JSON.pretty_generate({
+	  "dir" => "task/",
+  	  "shell" => "bash"
+	}))
+	puts "Initialized a structure for Pyke"
+	exit(0)
+end
+	
 unless File.exist?("pykeconfig.json")
   puts "pykeconfig.json not found"
   exit(1)
@@ -13,11 +28,8 @@ end
 
 config = JSON.parse(File.read("pykeconfig.json"))
 script = File.join(config["dir"], command)
-unless config.key?("shell")
-	puts '"shell" not defined in pykeconfig.json, falling back to bash'
-	shell = "bash"
-end
-shell = config["shell"]
+shell = config.fetch("shell", "bash")
+
 unless File.exist?(script)
 	puts "Task #{command} not found"
 	exit(1)
