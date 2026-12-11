@@ -8,5 +8,6 @@ build:
 clean:
 	rm -rf bin/*
 
-install:
-	$(INSTALL) -Dm755 bin/pyke $(DESTDIR)$(BINDIR)/pyke
+install: build
+	mkdir -p $(DESTDIR)$(BINDIR)
+	install -m755 bin/pyke $(DESTDIR)$(BINDIR)/pyke
