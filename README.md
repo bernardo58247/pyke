@@ -2,7 +2,7 @@
 A Build system made in Ruby when i was bored
 
 ## Requirements
-spinel, cc or any other C compiler, git and make
+spinel, cc or any other C compiler for spinel, git and make
 
 ## Building from source
 to build pyke, execute these commands:
